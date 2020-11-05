@@ -1,0 +1,1 @@
+![](https://github.com/Kearranza/Primer-Proyecto-Datos1/blob/main/Imagenes%20Wiki/Diagrama%20de%20Clases.png)
