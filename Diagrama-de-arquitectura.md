@@ -1,1 +1,1 @@
-![](file:///C:/Users/Bryan%20Mart%C3%ADnez/Downloads/Diagrama%20de%20arquitectura.jpeg)
+![](https://github.com/Kearranza/Primer-Proyecto-Datos1/blob/main/Imagenes%20Wiki/Diagrama%20de%20arquitectura.jpeg)
